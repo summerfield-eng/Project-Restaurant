@@ -1,0 +1,4 @@
+# Ignore build outputs and logs
+dist
+# Ignore dependency folders
+node_modules

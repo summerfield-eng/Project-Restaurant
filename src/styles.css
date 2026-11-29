@@ -1,0 +1,283 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: light;
+  --ink: #26382d;
+  --muted: #737b6f;
+  --cream: #f8f4ec;
+  --paper: #fffdf8;
+  --green: #405d45;
+  --orange: #cb7044;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+.site-header {
+  min-height: 86px;
+  padding: 0 clamp(22px, 7vw, 104px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  background: var(--paper);
+  border-bottom: 1px solid #e9e4d9;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  text-decoration: none;
+}
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--green);
+  border-radius: 50%;
+  color: var(--green);
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+}
+.brand-mark span {
+  color: var(--orange);
+}
+.brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+.brand-name span {
+  color: var(--orange);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nav-button {
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #697267;
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.nav-button:hover,
+.nav-button.active {
+  background: #edf0e8;
+  color: var(--green);
+}
+.nav-button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #d79570;
+  outline-offset: 3px;
+}
+.header-cta {
+  color: var(--green);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+.header-cta span {
+  margin-left: 5px;
+  color: var(--orange);
+}
+
+#content {
+  min-height: calc(100vh - 155px);
+}
+.hero {
+  max-width: 1240px;
+  min-height: 590px;
+  margin: 0 auto;
+  padding: 64px clamp(24px, 7vw, 100px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(36px, 7vw, 96px);
+}
+.eyebrow {
+  margin: 0 0 18px;
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+h1,
+h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+h1 {
+  max-width: 500px;
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.04;
+}
+.hero-copy {
+  max-width: 420px;
+  margin: 22px 0 28px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+.primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 19px;
+  border-radius: 4px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.primary-link span {
+  color: #e8b18b;
+  font-size: 18px;
+}
+.hero-art {
+  position: relative;
+  min-height: 405px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 48% 48% 5px 5px;
+  background: #d9dfcc;
+}
+.hero-art::before {
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(64, 93, 69, 0.22);
+  border-radius: 50%;
+  content: "";
+}
+.plate {
+  position: relative;
+  z-index: 1;
+  width: min(72%, 310px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 14px solid #fffdf8;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 42% 40%, #e9b75e 0 8%, transparent 9%),
+    radial-gradient(ellipse at 61% 58%, #bd613c 0 18%, transparent 19%),
+    radial-gradient(ellipse at 39% 62%, #71905a 0 17%, transparent 18%),
+    radial-gradient(ellipse at 55% 35%, #7b9860 0 13%, transparent 14%), #f0d38b;
+  box-shadow: 0 18px 36px #53624a38;
+}
+.plate span {
+  position: absolute;
+  top: 16%;
+  right: 11%;
+  color: #fffdf8;
+  font-size: 28px;
+  transform: rotate(18deg);
+}
+.art-caption {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  color: #56644d;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  font-style: italic;
+}
+.welcome-note {
+  padding: 34px 24px 54px;
+  text-align: center;
+}
+.welcome-note h2 {
+  font-size: clamp(28px, 3.5vw, 40px);
+}
+.welcome-note p {
+  margin: 12px auto 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.simple-page {
+  max-width: 800px;
+  min-height: 540px;
+  margin: auto;
+  padding: 120px 24px;
+  text-align: center;
+}
+.simple-page h1 {
+  max-width: none;
+  margin-bottom: 20px;
+  font-size: clamp(44px, 7vw, 68px);
+}
+.simple-page p:last-child {
+  max-width: 560px;
+  margin: auto;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.site-footer {
+  padding: 22px clamp(22px, 7vw, 104px);
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  background: #e9ecdf;
+  color: #65715f;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    min-height: 76px;
+    padding: 12px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .brand-name {
+    font-size: 17px;
+  }
+  .site-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  .header-cta {
+    margin-left: auto;
+  }
+  .hero {
+    min-height: 0;
+    padding: 54px 24px 36px;
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .hero-art {
+    min-height: 330px;
+  }
+  .site-footer {
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+  }
+}
